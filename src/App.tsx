@@ -24,7 +24,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="relative h-screen overflow-hidden selection:bg-brand-light/30 flex flex-col">
+    <div className="relative min-h-screen selection:bg-brand-light/30 flex flex-col">
       {/* Decorative Background Circles */}
       <div className="bg-circle bg-circle-tr" />
       <div className="bg-circle bg-circle-bl" />
@@ -38,7 +38,7 @@ export default function App() {
       />
 
       {/* Main Content */}
-      <div className={`main-content flex flex-col h-full ${animationPhase === 'ready' ? 'visible' : ''}`}>
+      <div className={`main-content flex flex-col min-h-screen ${animationPhase === 'ready' ? 'visible' : ''}`}>
         {/* Navbar */}
         <nav className="w-full px-8 py-4 flex items-center justify-between z-50 bg-white/80 backdrop-blur-sm border-b border-brand-border">
           <div className="flex items-center gap-3">
@@ -54,7 +54,7 @@ export default function App() {
         </nav>
 
         {/* Hero Section */}
-        <main className="flex-1 flex flex-col justify-center items-center px-6 max-w-5xl mx-auto w-full text-center">
+        <main className="flex-1 flex flex-col justify-center items-center px-6 py-10 max-w-5xl mx-auto w-full text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-slate-900 mb-4 tracking-tight">
             Something Big is On Its Way
           </h1>
