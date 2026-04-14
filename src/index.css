@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-primary: #3366FF;
+  --color-brand-light: #89BEFF;
+  --color-brand-tint: #EAF2FF;
+  --color-brand-border: #C5DCFF;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 overflow-x-hidden font-sans;
+  }
+}
+
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes logoToNav {
+  0% {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    width: 120px;
+  }
+  100% {
+    top: 1.5rem;
+    left: 2rem;
+    transform: translate(0, 0) scale(1);
+    width: 48px;
+  }
+}
+
+@keyframes contentFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.intro-logo {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  z-index: 100;
+  animation: fadeInScale 1.2s ease-out forwards;
+}
+
+.intro-logo.move-to-nav {
+  animation: logoToNav 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.main-content {
+  opacity: 0;
+}
+
+.main-content.visible {
+  animation: contentFadeIn 1s ease-out 0.2s forwards;
+}
+
+.bg-circle {
+  position: fixed;
+  width: 40vw;
+  height: 40vw;
+  background-color: var(--color-brand-tint);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bg-circle-tr {
+  top: -10vw;
+  right: -10vw;
+}
+
+.bg-circle-bl {
+  bottom: -10vw;
+  left: -10vw;
+}
+
+.feature-pill {
+  @apply px-4 py-2 rounded-full bg-brand-tint border border-brand-border text-brand-primary text-sm font-medium;
+}
+
+.stat-card {
+  @apply p-8 rounded-2xl bg-brand-tint border border-brand-border flex flex-col items-center justify-center text-center;
+}
+
+.btn-primary {
+  @apply px-8 py-3 bg-brand-primary text-white font-semibold rounded-lg hover:opacity-90 transition-opacity;
+}
+
+.input-field {
+  @apply px-4 py-3 border border-brand-border rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-primary bg-white w-full;
+}
+
