@@ -33,7 +33,7 @@ export default function App() {
       <img
         src="1.png"
         id="logo"
-        alt="GudKart Logo"
+        alt="GoodKart Logo"
         className={`intro-logo ${animationPhase !== 'initial' ? 'move-to-nav' : ''}`}
       />
 
@@ -44,12 +44,12 @@ export default function App() {
           <div className="flex items-center gap-3">
             <div className="w-12 h-12" />
             <div className="flex items-baseline">
-              <span className="text-2xl font-bold text-brand-primary">Gud</span>
+              <span className="text-2xl font-bold text-brand-primary">Good</span>
               <span className="text-2xl font-light text-brand-light">kart</span>
             </div>
           </div>
           <div className="hidden md:block text-sm font-medium text-slate-500">
-            Gud Deals. Gud Life.
+            Good Deals. Good Life.
           </div>
         </nav>
 
@@ -90,7 +90,7 @@ export default function App() {
         {/* Footer */}
         <footer className="py-4 text-center border-t border-brand-border bg-brand-tint/30">
           <p className="text-slate-500 text-sm">
-            © 2025 GudKart · Built for Sellers, by Sellers
+            © 2025 GoodKart · Built for Sellers, by Sellers
           </p>
         </footer>
       </div>
